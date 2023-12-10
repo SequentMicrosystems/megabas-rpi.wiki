@@ -59,14 +59,14 @@ Raspberry Pi.
 
 ![image](https://github.com/SequentMicrosystems/megabas-rpi/assets/63238534/f08f05a9-ca57-4c5a-b2fa-4c869790a94a)
 
-3. Two jumpers.
+3. Two jumpers
 
 > You do not need the jumpers when using only one Building Automation Card. See the STACK LEVEL
 JUMPERS section if you plan to use multiple cards.
 
 ![image](https://github.com/SequentMicrosystems/megabas-rpi/assets/63238534/d04eedf6-7dde-4387-92be-5d11f45f7332)
 
-4. All the required female mating connectors.
+4. All the required female mating connectors
 
 ![image](https://github.com/SequentMicrosystems/megabas-rpi/assets/63238534/ff117f39-9e00-47db-a368-6a7286210c27)
 
@@ -281,16 +281,16 @@ megabas <id> rcuout
 - Resolution: 12 bits
 - Sample rate: tbd
 
-**Contac Closure Inputs**
+**Contac Closure Inputs**:
 
 - Maximum count frequency: 100 Hz
 
-**0-10V Outputs:**
+**0-10V Outputs**:
 
 - Minimum Output Load: 1KΩ
 - Resolution: 13 BITS
 
-**Triac Outputs:**
+**Triac Outputs**:
 
 - Maximum Output Current: 1A
 - Maximum Output Voltage: 120V
