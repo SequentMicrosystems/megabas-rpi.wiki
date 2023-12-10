@@ -337,6 +337,7 @@ cd
 git clone https://github.com/SequentMicrosystems/megabas-rpi.git
 cd megabas-rpi
 sudo make install
+```
 
 3. Run the software:
 ```bash
