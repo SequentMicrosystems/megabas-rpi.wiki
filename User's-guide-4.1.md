@@ -1,6 +1,6 @@
 ## General Description
 
-![image](https://github.com/SequentMicrosystems/megabas-rpi/assets/63238534/ba727a41-a95b-4e56-aaa4-0b5f2c0e88f9)
+![image](https://github.com/SequentMicrosystems/megabas-rpi/assets/63238534/99f89ff9-1dbb-428a-b901-e4befce20d7a)
 
 The second generation of our Building Automation Card brings to the Raspberry Pi platform all the
 inputs and outputs required for Building Automation Systems. Stackable to 8 levels, the card works with
@@ -23,9 +23,9 @@ accidental shorts. A single 24V AC or DC power source supplies also 5V/3A for Ra
 ## Features
 
 - Eight jumper settable universal, analog/digital inputs
-- 0-10V Inputs or
-- Contact Closure Counter Inputs or
-- 1K/10K Temperature Sensor Inputs
+    - 0-10V Inputs **or**
+    - Contact Closure Counter Inputs **or**
+    - 1K/10K Temperature Sensor Inputs
 - Four 0-10V Outputs
 - Four TRIAC Outputs with 1A/48VAC drivers
 - Four General Purpose LED's
