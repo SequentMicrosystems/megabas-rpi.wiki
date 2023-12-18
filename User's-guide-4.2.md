@@ -141,11 +141,11 @@ control (jumpers removed) the RS485 signals. See the command line online help fo
 
 ## 1-Wire Interface
 
-![image](https://github.com/SequentMicrosystems/megabas-rpi/assets/63238534/baa2ba5b-ac50-4a5d-8bda-56af783509e4)
-
-
 A standard 1-Wire interface shares the 5 pin connector with the RS-485 port. 5V power and ground pins
 are also available.
+
+
+![image](https://github.com/SequentMicrosystems/megabas-rpi/assets/63238534/baa2ba5b-ac50-4a5d-8bda-56af783509e4)
 
 
 ## Raspberry Pi Header
@@ -306,7 +306,11 @@ All inputs and outputs are calibrated at test time at the end points and values 
 
 After calibration we checked the linearity over full scale and obtained the following results:
 
-![image](https://github.com/SequentMicrosystems/megabas-rpi/assets/63238534/a824d005-1608-4471-8889-d20e0bbda04c)
+
+|  Channel  | Max Error |   %   |
+|-----------|-----------|-------|
+| 0-10V IN  |    15μV   | 0.15% |
+| 0-10V OUT |    10μV   | 0.1%  |
 
 
 ## Mechanical Specifications
