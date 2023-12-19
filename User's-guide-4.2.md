@@ -356,3 +356,10 @@ cd ~/megabas-rpi
 git pull
 sudo make install
 ```
+
+
+## Errata
+
+The silkscreen of the Version 4.2 of the Building Automation Card has an error on the function of the DIP switches for selecting the input type. The correct silkscreen is shown below. It applies to each of the eight analog/digital inputs on the left side of the board.
+
+![image](https://github.com/SequentMicrosystems/megabas-rpi/assets/63238534/f4d4a069-d51a-4af1-8504-f8c744c7be1a)
