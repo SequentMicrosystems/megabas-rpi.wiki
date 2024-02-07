@@ -1,6 +1,6 @@
 ## General Description
 
-![image](https://github.com/SequentMicrosystems/megabas-rpi/assets/63238534/99f89ff9-1dbb-428a-b901-e4befce20d7a)
+![IMG_2024](https://github.com/SequentMicrosystems/megabas-rpi/assets/16224602/632a6772-5671-4905-93a4-7ef5ab194a79)
 
 The second generation of our Building Automation Card brings to the Raspberry Pi platform all the
 inputs and outputs required for Building Automation Systems. Stackable to 8 levels, the card works with
